@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Calculadora</title>
+</head>
+<body>
+    <div class="calculadora">
+        <div class="display">
+            <p class="display-texto" id="display-texto"></p>
+        </div>
+        <div class="teclas">
+            <div class="tecla-7" onclick="clicou('7')">7</div>
+            <div class="tecla-4" onclick="clicou('4')">4</div>
+            <div class="tecla-1" onclick="clicou('1')">1</div>
+            <div class="tecla-ponto" onclick="limpar()">AC</div>
+
+            <div class="tecla-8" onclick="clicou('8')">8</div>
+            <div class="tecla-5" onclick="clicou('5')">5</div>
+            <div class="tecla-2" onclick="clicou('2')">2</div>
+            <div class="tecla-0" onclick="clicou('0')">0</div>
+
+            <div class="tecla-9" onclick="clicou('9')">9</div>
+            <div class="tecla-6" onclick="clicou('6')">6</div>
+            <div class="tecla-3" onclick="clicou('3')">3</div>
+            <div class="tecla-dividir" onclick="operacao('÷')">÷</div>
+
+            <div class="tecla-multiplicar" onclick="operacao('X')">X</div>
+            <div class="tecla-subtrair" onclick="operacao('-')">-</div>
+            <div class="tecla-somar" onclick="operacao('+')">+</div>
+            <div class="tecla-igual" onclick="calcular()">=</div>
+        </div>
+    </div>
+</body>
+<script src="js/calculadora.js"></script>
+</html>
